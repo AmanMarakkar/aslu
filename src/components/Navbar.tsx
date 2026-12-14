@@ -23,9 +23,21 @@ export function Navbar() {
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault()
+    const wasMenuOpen = open
     setOpen(false)
-    const el = document.querySelector(href)
-    el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+
+    const scrollToTarget = () => {
+      document.querySelector(href)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+
+    if (wasMenuOpen) {
+      // The mobile dropdown's exit animation drives `height` via rAF, and
+      // running that at the same time as a native smooth scroll makes Chrome
+      // cancel the scroll outright. Wait for the collapse (250ms) to finish.
+      setTimeout(scrollToTarget, 300)
+    } else {
+      scrollToTarget()
+    }
   }
 
   return (
