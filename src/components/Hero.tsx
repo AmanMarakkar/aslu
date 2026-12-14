@@ -45,7 +45,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-violet-soft"
         >
-          {site.role}
+          {site.tagline}
         </motion.p>
 
         <motion.h1
@@ -72,7 +72,7 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.4 }}
           className="mt-6 max-w-xl text-base leading-relaxed text-mist md:text-lg"
         >
-          {site.intro}
+          {site.subline}
         </motion.p>
 
         <motion.div
@@ -82,26 +82,27 @@ export function Hero() {
           className="mt-10 flex flex-wrap items-center justify-center gap-4"
         >
           <a
-            href="#works"
-            onClick={(e) => handleScrollTo(e, '#works')}
+            href="#projects"
+            onClick={(e) => handleScrollTo(e, '#projects')}
             className="rounded-full bg-white px-7 py-3 text-sm font-medium text-black transition-transform hover:scale-[1.03] active:scale-[0.98]"
           >
-            Explore My Works
+            View my work
           </a>
           <a
-            href="#contact"
-            onClick={(e) => handleScrollTo(e, '#contact')}
+            href={site.whatsapp[0].url}
+            target="_blank"
+            rel="noreferrer noopener"
             className="rounded-full border border-white/15 px-7 py-3 text-sm font-medium text-white transition-colors hover:bg-white/5"
           >
-            Contact Me
+            WhatsApp me
           </a>
         </motion.div>
       </div>
 
       <motion.a
-        href="#about"
-        onClick={(e) => handleScrollTo(e, '#about')}
-        aria-label="Scroll to About section"
+        href="#services"
+        onClick={(e) => handleScrollTo(e, '#services')}
+        aria-label="Scroll to Services section"
         className="absolute bottom-8 left-1/2 -translate-x-1/2"
         initial={reduced ? undefined : { opacity: 0 }}
         animate={reduced ? undefined : { opacity: 1, y: [0, 8, 0] }}

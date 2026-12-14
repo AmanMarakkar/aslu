@@ -1,8 +1,10 @@
 import { Navbar } from '../components/Navbar'
 import { Hero } from '../components/Hero'
-import { About } from '../components/About'
-import { Skills } from '../components/Skills'
+import { Services } from '../components/Services'
+import { Projects } from '../components/Projects'
 import { Works } from '../components/Works'
+import { Process } from '../components/Process'
+import { About } from '../components/About'
 import { Contact } from '../components/Contact'
 
 export function Home() {
@@ -11,9 +13,11 @@ export function Home() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <Skills />
+        <Services />
+        <Projects />
         <Works />
+        <Process />
+        <About />
         <Contact />
       </main>
     </>

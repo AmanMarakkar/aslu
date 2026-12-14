@@ -13,3 +13,15 @@ export interface Work {
   aiTools?: string[]
   tags?: string[]
 }
+
+export interface WebsiteProject {
+  id: string
+  name: string
+  category: string
+  description: string
+  /** Live site URL, opened in a new tab via the "Visit website" button. */
+  url: string
+  /** Local screenshot under /public (e.g. "/media/projects/name.jpg"). */
+  screenshotSrc: string
+  tags: string[]
+}

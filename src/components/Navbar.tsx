@@ -2,10 +2,11 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 
 const links = [
-  { label: 'Home', href: '#home' },
+  { label: 'Services', href: '#services' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Videos', href: '#videos' },
+  { label: 'Process', href: '#process' },
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Works', href: '#works' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -45,7 +46,7 @@ export function Navbar() {
           ASLAH
         </a>
 
-        <ul className="hidden md:flex items-center gap-10 text-sm text-mist">
+        <ul className="hidden md:flex items-center gap-6 lg:gap-9 text-sm text-mist">
           {links.map((link) => (
             <li key={link.href}>
               <a

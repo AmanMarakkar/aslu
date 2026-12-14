@@ -24,15 +24,15 @@ export function Works() {
   const [active, setActive] = useState<Work | null>(null)
 
   return (
-    <section id="works" className="relative bg-ink px-6 py-28 md:py-36">
+    <section id="videos" className="relative bg-ink px-6 py-28 md:py-36">
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-violet-soft">
-            Portfolio
+            Video Work
           </p>
         </Reveal>
         <Reveal delay={0.05}>
-          <h2 className="mb-12 text-3xl font-semibold text-white md:text-5xl">My Works</h2>
+          <h2 className="mb-12 text-3xl font-semibold text-white md:text-5xl">Videos</h2>
         </Reveal>
 
         {groups.length === 0 ? (
